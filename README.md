@@ -1,2 +1,2 @@
-# Meu-primeiro-projeto
-Meu primeiro projeto no GitHub
+# Hoje é o Dia 1 do meu mini curso de GitHub.
+
