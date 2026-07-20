@@ -1,2 +1,2 @@
-# Hoje é o Dia 1 do meu mini curso de GitHub.
+# Esta mudança foi feita na branch "minha-primeira-branch".
 
